@@ -1,4 +1,4 @@
-# Hi, I'm Allison
+# Hi, I'm Allie
 
 I'm a data scientist and application developer with a background in econometrics, quantitative analysis, and business consulting.
 
