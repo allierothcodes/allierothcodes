@@ -1,24 +1,30 @@
-# Hi, I'm Allie
+# Allie Roth
 
-I'm a data scientist and application developer with a background in econometrics, quantitative analysis, and business consulting.
+**Data Scientist | Quantitative Research | Applied AI & Analytical Applications**
 
-My work has focused on translating business problems into practical technical solutions, including analytical applications, workflow automation, and applied AI tools. I enjoy exploring new technologies, building applications, and finding ways to make complex processes more efficient and accessible.
+I build analytical software and research workflows at the intersection of statistics, economics, and technology. My background spans quantitative modeling, business consulting, application development, and the automation of complex analytical processes.
 
-## Areas of Interest
+I hold master's degrees in Econometrics & Quantitative Economics and Data Science. My approach emphasizes rigorous evaluation, reproducibility, and practical implementation.
 
-- Application Development
-- Applied AI & Generative AI
-- Python & Analytical Tools
-- Quantitative Analysis
-- Business Process Automation
-- Data Science & Machine Learning
+## Selected projects
 
-## Technologies
+| Project | Research & engineering focus |
+| --- | --- |
+| [LLM Evaluation Toolkit](https://github.com/allierothcodes/llm-evaluation-toolkit) | Experimental evaluation of generative AI models, measuring accuracy, reliability, consistency, and latency across 240 requests. |
+| [Factor Investing & Portfolio Construction](https://github.com/allierothcodes/factor-investing-research) | Comparative portfolio backtesting, risk-adjusted performance, transaction costs, and statistical inference. |
+| [Economic Regime Analysis](https://github.com/allierothcodes/economic-regime-analysis) | Recession probability forecasting using probit models, expanding-window validation, calibration, and analysis of data revision risk. |
+| [Intelligent Document Processing](https://github.com/allierothcodes/intelligent-document-processing) | Layout-aware extraction and OCR, field-level validation, evidence capture, and human-in-the-loop review. |
+| [Automated Data Pipeline](https://github.com/allierothcodes/automated-data-pipeline) | Incremental API ingestion, revision-aware DuckDB storage, data quality, idempotency, and offline recovery. |
+| [Statistical Segmentation & Model Validation](https://github.com/allierothcodes/statistical-segmentation) | Unsupervised learning, cluster stability, preprocessing sensitivity, simulation, and temporal validation. |
+
+These independent portfolio projects demonstrate my research and engineering approach using public or synthetic data. They include documented methodologies, automated checks, and reproducibility workflows. Proprietary professional work and private applications are not included.
+
+## Technical experience
 
 - **Languages:** Python, R, SQL
-- **Application Development:** Python Dash, R Shiny
-- **Data & Analytics:** Databricks, PySpark
+- **Data & modeling:** Databricks, PySpark, MLflow, statistical modeling, machine learning
+- **Applications:** Dash, Shiny, applied AI, analytical workflow automation
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/allison-roth-ms-4b0728104/)
+[Personal website & portfolio](https://allieroth.arhq.workers.dev) · [LinkedIn](https://www.linkedin.com/in/allison-roth-ms-4b0728104/)
